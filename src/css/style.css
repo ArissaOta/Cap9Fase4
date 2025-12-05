@@ -1,0 +1,55 @@
+/* Fundo em degradê da página inteira */
+.bg-gradient-aurora {
+  background: radial-gradient(circle at top left, #3b82f6, #0f172a 45%, #020617 100%);
+}
+
+/* Card levemente translúcido para dar sensação “glassmorphism” */
+.card-glass {
+  background-color: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(12px);
+}
+
+/* Lado esquerdo com identidade visual da fintech */
+.bg-aurora {
+  background: linear-gradient(135deg, #1d4ed8, #4f46e5, #7c3aed);
+}
+
+/* Cor de destaque da fintech */
+.text-aurora {
+  color: #4f46e5;
+}
+
+.text-aurora:hover {
+  color: #4338ca;
+}
+
+/* Botão principal customizado, aproveitando a estrutura do Bootstrap */
+.btn-aurora {
+  background: linear-gradient(135deg, #4f46e5, #3b82f6);
+  border: none;
+  color: #ffffff;
+  box-shadow: 0 12px 25px rgba(79, 70, 229, 0.35);
+}
+
+.btn-aurora:hover {
+  background: linear-gradient(135deg, #4338ca, #2563eb);
+  color: #ffffff;
+}
+
+/* Ajustes de formulário para ficar mais elegante */
+.form-control {
+  border-radius: 0.75rem;
+  border-color: #e5e7eb;
+}
+
+.form-control:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 0.15rem rgba(79, 70, 229, 0.25);
+}
+
+/* Pequeno ajuste de espaçamento em telas menores */
+@media (max-width: 575.98px) {
+  .card-glass {
+    border-radius: 1.5rem;
+  }
+}
