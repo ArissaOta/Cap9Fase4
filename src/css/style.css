@@ -29,6 +29,7 @@
   border: none;
   color: #ffffff;
   box-shadow: 0 12px 25px rgba(79, 70, 229, 0.35);
+  border-radius: 0.9rem;
 }
 
 .btn-aurora:hover {
@@ -47,9 +48,56 @@
   box-shadow: 0 0 0 0.15rem rgba(79, 70, 229, 0.25);
 }
 
-/* Pequeno ajuste de espaçamento em telas menores */
-@media (max-width: 575.98px) {
+/* Logo como imagem */
+.logo-img {
+  max-height: 40px;    /* controla a altura máxima */
+  width: auto;         /* mantém a proporção */
+}
+
+/* Seção SOBRE NÓS */
+.sobre-nos-section {
+  background-color: #020617;
+  border-top: 1px solid rgba(148, 163, 184, 0.25);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.sobre-nos-badge {
+  background: rgba(15, 23, 42, 0.85);
+  color: #a5b4fc;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+}
+
+/* Imagem da seção sobre nós */
+.sobre-nos-img {
+  border-radius: 1.5rem;
+  box-shadow: 0 20px 45px rgba(15, 23, 42, 0.7);
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  object-fit: cover;
+}
+
+/* “Bolinha” usada nos bullets da seção sobre nós */
+.icon-bullet {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #4f46e5, #3b82f6);
+  margin-top: 4px;
+}
+
+/* Ajustes de responsividade */
+@media (max-width: 767.98px) {
   .card-glass {
     border-radius: 1.5rem;
+  }
+
+  .sobre-nos-section {
+    text-align: center;
+  }
+
+  .icon-bullet {
+    margin-left: auto;
+    margin-right: auto;
   }
 }
